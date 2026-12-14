@@ -1,7 +1,7 @@
 # Flood10k Classifier
 
 사진을 **정상(normal)** / **침수(flood)** 두 가지로 분류하는 이미지 분류 모델입니다.
-Flood10k 데이터셋으로 YOLO11 분류 모델(`yolo11n-cls`)을 전이 학습했습니다.
+[Flood10k 데이터셋](https://data.mendeley.com/datasets/4sgcd7zdsp/1)으로 YOLO11 분류 모델(`yolo11n-cls`)을 전이 학습했습니다.
 
 ## 결과 (test 셋, 942장)
 
@@ -31,7 +31,7 @@ Flood10k 데이터셋으로 YOLO11 분류 모델(`yolo11n-cls`)을 전이 학습
 - 정상과 침수 양쪽에 동시에 들어 있는 이미지는 없었습니다.
 - 분할은 `seed=42`로 고정했습니다.
 
-데이터셋은 저장소에 포함되어 있지 않습니다. `Flood10k.zip`을 따로 받아 사용하세요.
+데이터셋은 저장소에 포함되어 있지 않습니다. [Mendeley Data의 Flood10k](https://data.mendeley.com/datasets/4sgcd7zdsp/1)에서 받아 사용하세요.
 
 ## 학습 방법
 
